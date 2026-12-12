@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+*.sqlite3
+venv/
+env/
+.env
+.idea/
+.vscode/
+.pytest_cache/
+media/
+sent_emails/
